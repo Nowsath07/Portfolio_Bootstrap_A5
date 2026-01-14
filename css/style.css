@@ -1,0 +1,17 @@
+.hero-section {
+  background: url('../image/hero.jpg') no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+}
+
+.hero-section h1 {
+  font-weight: bold;
+}
+
+.hero-section .btn {
+  padding: 10px 25px;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
